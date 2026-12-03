@@ -8,6 +8,53 @@
     <link rel="stylesheet" href="../css/components.css">
     <link rel="stylesheet" href="../css/animations.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <style>
+        .legal-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+        .legal-table th, .legal-table td {
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            padding: 0.8rem;
+            text-align: left;
+            color: var(--text-dim);
+        }
+        .legal-table th {
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--cyan);
+            font-weight: 600;
+        }
+        .legal-table tr:nth-child(even) {
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .legal-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .legal-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .legal-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--blue-light);
+        }
+        .legal-sub {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+    </style>
 </head>
 <body>
     <div class="aurora-bg"></div>
@@ -37,11 +84,13 @@
 
                     <h3>3. Состав обрабатываемых данных</h3>
                     <p>3.1. Оператор обрабатывает следующие категории данных, предоставляемых Пользователем добровольно:</p>
-                    <p>— имя пользователя (логин);<br>
-                    — пароль (в хешированном виде);<br>
-                    — контент, загружаемый в личном кабинете (текст, изображения, видео);<br>
-                    — аватар и фоновое изображение (видео);<br>
-                    — информация о лайках и публикациях.</p>
+                    <ul class="legal-list">
+                        <li>Имя пользователя (логин);</li>
+                        <li>Пароль (в хешированном виде);</li>
+                        <li>Контент, загружаемый в личном кабинете (текст, изображения, видео);</li>
+                        <li>Аватар и фоновое изображение (видео);</li>
+                        <li>Информация о лайках и публикациях.</li>
+                    </ul>
                     <p>3.2. Оператор не обрабатывает специальные категории персональных данных (раса, национальность, политические взгляды, религиозные убеждения, состояние здоровья, интимная жизнь) и биометрические данные.</p>
                     <p>3.3. Все данные хранятся исключительно в локальном хранилище браузера Пользователя (localStorage и IndexedDB) и не передаются на серверы Оператора или третьих лиц.</p>
 
