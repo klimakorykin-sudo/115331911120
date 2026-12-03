@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Если соглашение не принято — не показываем окно обновления (пусть сначала примет)
     if (!agreementAccepted) return;
 
-    const CURRENT_VERSION = '1.4.3'; // Меняй при каждом обновлении
+    const CURRENT_VERSION = '1.4.7'; 
     const STORAGE_KEY = 'siteVersion';
     const POPUP_DELAY_KEY = 'updatePopupDelay';
 
@@ -22,11 +22,13 @@ document.addEventListener('DOMContentLoaded', () => {
             modal.innerHTML = `
                 <div class="agreement-content" style="max-width: 500px;">
                     <h2 style="color: var(--cyan); margin-bottom: 1rem;">Доступно обновление!</h2>
-                    <p style="color: var(--text-dim); margin-bottom: 1rem;">Мы добавили новый функционал. Обновите страницу, чтобы увидеть изменения.</p>
+                    <p style="color: var(--text-dim); margin-bottom: 1rem;">Я добавил новый функционал. Обновите страницу, чтобы увидеть изменения.</p>
                     <ul style="text-align: left; color: var(--text-dim); margin-bottom: 1.5rem; padding-left: 1.2rem;">
                         <li>Новый дизайн и шрифты</li>
                         <li>Улучшенная галерея с фото</li>
                         <li>Исправлены баги с фоном</li>
+                        <li>Исправлены баги с галереей</li>
+                        <li>Плеер сдвинут ближе к аватарке</li>
                     </ul>
                     <div class="agreement-actions" style="display: flex; gap: 1rem; justify-content: center;">
                         <button class="contact-btn" id="updateNow" style="padding: 0.8rem 2rem;">Обновить сейчас</button>
