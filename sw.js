@@ -1,4 +1,4 @@
-const CACHE_NAME = '1-15-33-v2';
+const CACHE_NAME = '1-15-33-v100';
 const ASSETS = [
     './',
     './index.html',
@@ -14,7 +14,17 @@ const ASSETS = [
     './js/account.js',
     './js/announce.js',
     './js/boost.js',
+    './js/particles.js',
+    './js/update.js',
     './assets/logo.svg',
+    './assets/avatar.png',
+    './assets/music.mp3',
+    './assets/photo1.jpg',
+    './assets/photo2.jpg',
+    './assets/photo3.jpg',
+    './assets/photo4.jpg',
+    './assets/photo5.jpg',
+    './assets/photo6.jpg',
     './pages/privacy.html',
     './pages/terms.html'
 ];
