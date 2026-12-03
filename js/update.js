@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Если соглашение не принято — не показываем окно обновления (пусть сначала примет)
     if (!agreementAccepted) return;
 
-    const CURRENT_VERSION = '1.5.0'; 
+    const CURRENT_VERSION = '1.5.1'; 
     const STORAGE_KEY = 'siteVersion';
     const POPUP_DELAY_KEY = 'updatePopupDelay';
 
