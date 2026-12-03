@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#060913">
+    <title>1-15-33</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <div class="aurora-bg"></div>
+
+    <div class="announce-bar" id="announceBar">
+        <span>🚀 Скоро переезд на домен <b>.ru</b> и серверы Яндекса. Следите за обновлениями!</span>
+        <button class="announce-close" id="announceClose">✕</button>
+    </div>
+
+    <header class="header">
+        <a href="pages/account.html" class="avatar-link" id="headerAvatarLink">
+            <img src="assets/avatar.png" alt="Профиль" id="headerAvatar" class="header-avatar">
+        </a>
+        
+        <div class="audio-player">
+            <button class="audio-btn" id="playBtn" aria-label="Включить музыку">▶</button>
+            <span class="audio-text">Моя музыка</span>
+            <audio id="bgMusic" loop preload="none">
+                <!-- ЗАМЕНИ НА СВОЙ ТРЕК -->
+                <source src="assets/music.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="header-actions">
+            <a href="pages/feed.html" class="header-btn glass">Соцсеть</a>
+            <a href="pages/account.html" class="header-btn" id="profileBtn" style="display: none;">Мой профиль</a>
+            <a href="pages/login.html" class="header-btn" id="loginBtn">Войти</a>
+            <a href="pages/register.html" class="header-btn accent" id="registerBtn">Создать кабинет</a>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="#hero" class="nav-link active">Главная</a>
+        <a href="#about" class="nav-link">Обо мне</a>
+        <a href="#achievements" class="nav-link">Достижения</a>
+        <a href="#gallery" class="nav-link">Галерея</a>
+    </nav>
+
+    <main>
+        <section id="hero" class="section">
+            <div class="container">
+                <div class="hero-badge">
+                    <span class="badge-name">Анна Сосницкая</span>
+                    <span class="badge-status">III взрослый разряд</span>
+                </div>
+                <h1 class="hero-title">Аня</h1>
+                <div class="hero-quote-wrapper">
+                    <p class="hero-quote">«Я люблю гимнастику, потому что она у меня получается. Мне она нравится. Элементы. Когда уже многому научился, становится проще заниматься гимнастикой»</p>
+                    <span class="hero-quote-author">— Анна Сосницкая</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="pages/register.html" class="cta-btn">Создать личный кабинет</a>
+                    <a href="#about" class="cta-btn ghost">Узнать больше</a>
+                </div>
+                <div class="scroll-hint">Листай вниз ↓</div>
+            </div>
+        </section>
+
+        <!-- НОВЫЙ ТЕКСТ "ОБО МНЕ" (СНОВА НАПИСАН С НУЛЯ) -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about-box reveal">
+                    <p class="about-text">Привет! Я Аня. Мне 13, и я из Пскова. Моя жизнь — это ковёр, лента и постоянное движение. Учусь в спортивной школе «Гармония», где тренируюсь под руководством Елены Александровны Тихой. У меня уже есть III взрослый разряд, и я не собираюсь останавливаться на достигнутом.</p>
+                    <p class="about-text">Выступаю в индивидуальном многоборье и синхронных группах. Люблю чувство полёта, когда всё получается идеально — синхронно и красиво. Тренируюсь в залах на Кузнецкой и Гоголя. В жизни, кроме спорта, ценю минимализм, природу и современную хореографию.</p>
+                    <div class="about-stats">
+                        <div class="stat"><span class="stat-number">13</span><span class="stat-label">Лет</span></div>
+                        <div class="stat"><span class="stat-number">III</span><span class="stat-label">Взрослый разряд</span></div>
+                        <div class="stat"><span class="stat-number">Гармония</span><span class="stat-label">Школа</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section">
+            <div class="container">
+                <h2 class="section-title">Достижения</h2>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Март 2022</span>
+                            <h3>Бронза в Великих Луках</h3>
+                            <p>Выездной Чемпионат и первенство города Великие Луки (СК «Стрелец»). Заняла III место в индивидуальном многоборье среди девочек 2013 г.р.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Май 2022</span>
+                            <h3>Победа на «Гимнастраде»</h3>
+                            <p>Региональный этап Всероссийского марафона «Гимнастрада» (Псков). Как капитан команды СШ «Гармония» привела команду к 1-му месту в номинации «Успех без границ». Дала интервью телеканалу ГТРК «Псков».</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Март 2023</span>
+                            <h3>«Новогорские созвездия» (Москва)</h3>
+                            <p>Всероссийские соревнования в Центре гимнастики Ирины Винер-Усмановой. Заняла 24-е место в итоговом многоборье с суммой 43.30 балла (оценки: 15.80, 15.15, 12.35).</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Ежегодно</span>
+                            <h3>Постоянная участница соревнований</h3>
+                            <p>Первенство города Пскова, открытый Кубок Псковской области, Межрегиональный турнир памяти Александра Невского. Также была заявлена на Международный турнир «Рождественская звёздочка».</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ГАЛЕРЕЯ С ТВОИМИ ФОТО -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">Галерея</h2>
+                <div class="gallery-grid">
+                    <!-- Замени photo1.jpg, photo2.jpg и т.д. на свои файлы в папке assets -->
+                    <img src="assets/photo1.jpg" alt="Фото 1" class="gallery-item reveal">
+                    <img src="assets/photo2.jpg" alt="Фото 2" class="gallery-item reveal">
+                    <img src="assets/photo3.jpg" alt="Фото 3" class="gallery-item reveal">
+                    <img src="assets/photo4.jpg" alt="Фото 4" class="gallery-item reveal">
+                    <img src="assets/photo5.jpg" alt="Фото 5" class="gallery-item reveal">
+                    <img src="assets/photo6.jpg" alt="Фото 6" class="gallery-item reveal">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="pages/privacy.html">Политика конфиденциальности</a>
+            <a href="pages/terms.html">Пользовательское соглашение</a>
+            <a href="pages/register.html">Личный кабинет</a>
+            <a href="https://gtrkpskov.ru/news-feed/vesti-pskov/28370-na-marafone-gimnastrada-vstretilis-sorok-komand-iz-pskova-i-velikikh-luk.html" target="_blank">Статья ГТРК «Псков»</a>
+        </div>
+        <p class="footer-copy">© 2026 1-15-33. Скоро переезд на домен .ru и серверы Яндекса.</p>
+    </footer>
+
+    <div class="agreement-modal" id="agreementModal">
+        <div class="agreement-content">
+            <h2>Добро пожаловать!</h2>
+            <p>Перед использованием сайта необходимо ознакомиться и принять наши документы.</p>
+            <div class="agreement-links">
+                <a href="pages/privacy.html" target="_blank">Политика конфиденциальности</a>
+                <a href="pages/terms.html" target="_blank">Пользовательское соглашение</a>
+            </div>
+            <div class="agreement-actions">
+                <button class="contact-btn" id="acceptAgreement">Принимаю</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/boost.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/agreement.js"></script>
+    <script src="js/account.js"></script>
+    <script src="js/announce.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/update.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+    "name": "1-15-33 | Художественная гимнастика",
+    "short_name": "1-15-33",
+    "description": "Персональный сайт Ани. Художественная гимнастика, достижения, галерея.",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#060913",
+    "theme_color": "#060913",
+    "icons": [
+        {
+            "src": "assets/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

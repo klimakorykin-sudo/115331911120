@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Аня</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div class="aurora-bg"></div>
+    <nav class="nav">
+        <a href="../index.html" class="nav-link">Главная</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="achievements.html" class="nav-link">Достижения</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+        <a href="contact.html" class="nav-link active">Контакты</a>
+    </nav>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Связаться</h2>
+                <div class="contact-box reveal">
+                    <p>Хочешь сотрудничать или просто поздороваться? Напиши!</p>
+                    <form class="contact-form" action="mailto:anya@example.com" method="post" enctype="text/plain">
+                        <input type="text" name="name" placeholder="Твоё имя" required>
+                        <textarea name="message" placeholder="Твоё сообщение..." rows="4" required></textarea>
+                        <button type="submit" class="contact-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="../js/utils.js"></script>
+    <script src="../js/scroll.js"></script>
+</body>
+</html>

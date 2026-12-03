@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="48" y2="48">
+            <stop stop-color="#ff00cc"/>
+            <stop offset="1" stop-color="#3333ff"/>
+        </linearGradient>
+    </defs>
+    <circle cx="24" cy="24" r="22" stroke="url(#g)" stroke-width="3" fill="#060913"/>
+    <text x="24" y="29" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="11" fill="url(#g)">1-15-33</text>
+</svg>

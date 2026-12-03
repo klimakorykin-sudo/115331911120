@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация | 1-15-33</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div class="aurora-bg"></div>
+    <nav class="nav">
+        <a href="../index.html" class="nav-link">Главная</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="achievements.html" class="nav-link">Достижения</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+    </nav>
+    <main>
+        <section class="section">
+            <div class="container auth-container">
+                <div class="auth-card">
+                    <div class="auth-header">
+                        <div class="auth-icon">🔐</div>
+                        <h2>Создать аккаунт</h2>
+                        <p>Присоединяйся к 1-15-33. Твой локальный профиль.</p>
+                    </div>
+                    
+                    <form class="auth-form" id="registerForm">
+                        <div class="input-group">
+                            <label for="username">Имя пользователя</label>
+                            <input type="text" id="username" name="username" placeholder="Например, Anya_Gym" required autocomplete="username">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password">Пароль</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="password" name="password" placeholder="••••••••" required minlength="4" autocomplete="new-password">
+                                <button type="button" class="eye-btn" id="togglePass" aria-label="Показать пароль">👁</button>
+                            </div>
+                            <div class="password-hint">
+                                <div class="strength-bar"><div class="strength-fill" id="strengthFill"></div></div>
+                                <span id="strengthText">Сложность: —</span>
+                            </div>
+                        </div>
+
+                        <div class="generate-section">
+                            <button type="button" class="gen-btn" id="generateBtn">✨ Сгенерировать надежный пароль</button>
+                        </div>
+
+                        <div class="input-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="agreeTerms" required>
+                                <span>Я принимаю <a href="terms.html" target="_blank">Пользовательское соглашение</a> и <a href="privacy.html" target="_blank">Политику конфиденциальности</a></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="auth-submit">Зарегистрироваться</button>
+                    </form>
+                    
+                    <p class="auth-switch">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="../js/utils.js"></script>
+    <script src="../js/account.js"></script>
+</body>
+</html>

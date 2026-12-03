@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | 1-15-33</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div class="aurora-bg" id="profileBg"></div>
+    <nav class="nav">
+        <a href="../index.html" class="nav-link">Главная</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="achievements.html" class="nav-link">Достижения</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+        <a href="feed.html" class="nav-link">Соцсеть</a>
+    </nav>
+    <main>
+        <section class="section" style="padding-top: 140px;">
+            <div class="container">
+                <h2 class="section-title" style="opacity:1; transform:none;">Личный кабинет</h2>
+                
+                <div id="authRequired" class="contact-box" style="display:none; opacity:1; transform:none;">
+                    <p>Вы не авторизованы. Войдите или создайте аккаунт.</p>
+                    <div class="hero-cta" style="margin-top:1.5rem;">
+                        <a href="login.html" class="cta-btn">Войти</a>
+                        <a href="register.html" class="cta-btn ghost">Создать кабинет</a>
+                    </div>
+                </div>
+
+                <div id="socialBox" class="social-box" style="display:none; opacity:1; transform:none;">
+                    <!-- Профиль -->
+                    <div class="profile-section">
+                        <div class="avatar-container">
+                            <img src="../assets/avatar.png" alt="Аватар" id="userAvatar" class="avatar-img" onclick="document.getElementById('avatarInput').click()">
+                            <input type="file" id="avatarInput" accept="image/*" hidden>
+                        </div>
+                        <div class="profile-info">
+                            <h3 id="accountName">Привет!</h3>
+                            <p class="profile-status">Статус: <span id="userStatus">Новичок</span></p>
+                        </div>
+                        <button class="contact-btn small" id="logoutBtn">Выйти</button>
+                    </div>
+
+                    <!-- Настройка фона и стиля -->
+                    <div class="bg-settings-container">
+                        <div class="bg-setting">
+                            <label class="file-label" style="width:100%; text-align:center; margin-bottom: 0.5rem;">
+                                🖼️ Установить свой фон (фото или видео)
+                                <input type="file" id="bgInput" accept="image/*,video/*" hidden>
+                            </label>
+                        </div>
+                        <div class="bg-theme">
+                            <label for="themeSelect" style="font-size:0.85rem; color:var(--blue-light); margin-right:0.5rem;">Стиль сайта:</label>
+                            <select id="themeSelect" class="theme-select">
+                                <option value="default">Стандартный</option>
+                                <option value="dark-blue">Темно-синий</option>
+                                <option value="anime-dark">Аниме (тёмный)</option>
+                                <option value="gamer">Геймерский</option>
+                            </select>
+                        </div>
+                        <div class="bg-theme" style="margin-top: 0.5rem;">
+                            <label for="animSelect" style="font-size:0.85rem; color:var(--blue-light); margin-right:0.5rem;">Анимация фона:</label>
+                            <select id="animSelect" class="theme-select">
+                                <option value="network">Нейросеть (Паутина)</option>
+                                <option value="particles">Частицы (Звезды)</option>
+                                <option value="matrix">Матрица (Код)</option>
+                                <option value="waves">Волны</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Детали профиля -->
+                    <div class="profile-details-grid">
+                        <div class="detail-item"><span>Возраст:</span> <span id="userAge">13 лет</span></div>
+                        <div class="detail-item"><span>Дата рождения:</span> <span id="userBday">2013</span></div>
+                        <div class="detail-item"><span>Биография:</span> <span id="userBio">Художественная гимнастика, III взрослый разряд, СШ «Гармония»</span></div>
+                        <div class="detail-item"><span>Рекомендации:</span> <span id="userRecs">Нет</span></div>
+                        <div class="detail-item"><span>Резюме:</span> <span id="userResume">Нет</span></div>
+                        <div class="detail-item"><span>Контакты:</span> <span id="userContacts">Нет</span></div>
+                    </div>
+
+                    <!-- Создание поста -->
+                    <div class="create-post">
+                        <textarea id="postText" placeholder="Что нового? Поделись историей..." rows="3"></textarea>
+                        <div class="post-actions">
+                            <label class="file-label">📷 Фото<input type="file" id="postImage" accept="image/*" hidden></label>
+                            <label class="file-label">🎬 Видео<input type="file" id="postVideo" accept="video/*" hidden></label>
+                            <button class="cta-btn small" id="publishBtn">Опубликовать</button>
+                        </div>
+                    </div>
+
+                    <!-- Лента -->
+                    <div class="feed" id="feed"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="../js/utils.js"></script>
+    <script src="../js/account.js"></script>
+</body>
+</html>
