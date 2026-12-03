@@ -1,588 +1,116 @@
-.header {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%;
-    padding: 1rem 2rem;
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 1rem;
-    z-index: 30;
-    pointer-events: none;
-}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пользовательское соглашение | 1-15-33</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <style>
+        .legal-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+        .legal-table th, .legal-table td {
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            padding: 0.8rem;
+            text-align: left;
+            color: var(--text-dim);
+        }
+        .legal-table th {
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--cyan);
+            font-weight: 600;
+        }
+        .legal-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .legal-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .legal-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--blue-light);
+        }
+    </style>
+</head>
+<body>
+    <div class="aurora-bg"></div>
+    <nav class="nav">
+        <a href="../index.html" class="nav-link">Главная</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="achievements.html" class="nav-link">Достижения</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+        <a href="feed.html" class="nav-link">Соцсеть</a>
+    </nav>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title" style="opacity:1; transform:none;">Пользовательское соглашение</h2>
+                <div class="legal-box" style="opacity:1; transform:none;">
+                    <p><strong>Редакция от:</strong> 3 декабря 2026 г.</p>
 
-.audio-player, .timer-badge {
-    pointer-events: auto;
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px solid rgba(59, 130, 246, 0.2);
-    padding: 0.4rem 1rem;
-    border-radius: 50px;
-    font-size: 0.75rem;
-    color: var(--text-dim);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    transition: border-color 0.3s;
-}
+                    <h3>1. Общие положения</h3>
+                    <p>1.1. Настоящее Пользовательское соглашение (далее — «Соглашение») регулирует отношения между Администрацией сайта «1-15-33» (далее — «Администрация») и Пользователем сети Интернет (далее — «Пользователь»), использующим Сайт.</p>
+                    <p>1.2. Использование Сайта означает полное и безоговорочное принятие Пользователем условий настоящего Соглашения.</p>
+                    <p>1.3. Соглашение вступает в силу с момента начала использования Сайта и действует бессрочно.</p>
+                    <p>1.4. Администрация вправе вносить изменения в Соглашение в одностороннем порядке. Изменения вступают в силу с момента публикации на Сайте.</p>
 
-.audio-player:hover, .timer-badge:hover {
-    border-color: var(--cyan);
-}
+                    <h3>2. Предмет соглашения</h3>
+                    <p>2.1. Администрация предоставляет Пользователю доступ к функционалу Сайта, включая локальный личный кабинет, просмотр контента, публикацию постов, лайки, установку аватара и фона, а также локальную ленту.</p>
+                    <p>2.2. Сайт является персональным проектом и не преследует коммерческих целей.</p>
 
-.audio-btn {
-    background: none;
-    border: none;
-    color: var(--cyan);
-    font-size: 1rem;
-    cursor: pointer;
-    width: 24px; height: 24px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.2s;
-}
+                    <h3>3. Права и обязанности Пользователя</h3>
+                    <p>3.1. Пользователь обязуется использовать Сайт только в законных целях.</p>
+                    <p>3.2. Пользователь обязуется не предпринимать действий, направленных на нарушение работы Сайта, включая попытки несанкционированного доступа, распространение вредоносного кода, перегрузку инфраструктуры.</p>
+                    <p>3.3. Пользователь несёт ответственность за сохранность своих учётных данных (логина и пароля) в локальном личном кабинете.</p>
+                    <p>3.4. Пользователь обязуется не размещать контент, нарушающий законодательство РФ, права третьих лиц, содержащий оскорбления, призывы к насилию, материалы экстремистского характера.</p>
+                    <p>3.5. Пользователь вправе в любой момент прекратить использование Сайта.</p>
 
-.audio-btn:hover { transform: scale(1.1); }
-.audio-text { font-size: 0.7rem; }
-.timer-badge span { color: var(--cyan); font-weight: 600; }
+                    <h3>4. Права и обязанности Администрации</h3>
+                    <p>4.1. Администрация обязуется обеспечивать функционирование Сайта в пределах своих возможностей.</p>
+                    <p>4.2. Администрация вправе приостанавливать работу Сайта для технического обслуживания, обновления или по иным причинам без предварительного уведомления.</p>
+                    <p>4.3. Администрация не обязана сохранять данные локального личного кабинета при очистке браузера Пользователем.</p>
 
-.nav {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%;
-    padding: 4.5rem 3rem 1.5rem 3rem;
-    display: flex;
-    justify-content: flex-end;
-    gap: 2rem;
-    z-index: 20;
-    background: linear-gradient(to bottom, rgba(6, 9, 19, 0.95) 0%, rgba(6, 9, 19, 0.6) 70%, transparent 100%);
-}
+                    <h3>5. Интеллектуальная собственность</h3>
+                    <p>5.1. Все материалы, размещённые на Сайте (тексты, изображения, аудиозаписи, элементы дизайна), являются собственностью Администрации или используются с разрешения правообладателей.</p>
+                    <p>5.2. Копирование, воспроизведение, распространение материалов Сайта без письменного разрешения Администрации запрещено.</p>
+                    <p>5.3. Пользователь сохраняет права на загружаемый им контент. Загружая контент, Пользователь подтверждает, что обладает необходимыми правами на его распространение.</p>
 
-.nav-link {
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    color: var(--text-dim);
-    transition: color 0.3s;
-    position: relative;
-    font-weight: 600;
-}
+                    <h3>6. Отказ от гарантий и ограничение ответственности</h3>
+                    <p>6.1. Сайт предоставляется «как есть» (as is). Администрация не гарантирует бесперебойную работу, отсутствие ошибок или соответствие Сайта ожиданиям Пользователя.</p>
+                    <p>6.2. Администрация не несёт ответственности за любые прямые или косвенные убытки, возникшие в результате использования или невозможности использования Сайта.</p>
+                    <p>6.3. Администрация не несёт ответственности за содержание внешних ресурсов, ссылки на которые могут присутствовать на Сайте.</p>
+                    <p>6.4. Администрация не несёт ответственности за утрату данных локального личного кабинета вследствие действий Пользователя (очистка кэша, смена устройства, использование режима инкогнито).</p>
+                    <p>6.5. Администрация не несёт ответственности за контент, загруженный Пользователем, и за возможные нарушения прав третьих лиц с его стороны.</p>
 
-.nav-link:hover, .nav-link.active { color: var(--cyan); }
+                    <h3>7. Обработка персональных данных</h3>
+                    <p>7.1. Обработка персональных данных осуществляется в соответствии с Политикой конфиденциальности, опубликованной на Сайте, и Законом о персональных данных.</p>
+                    <p>7.2. Используя Сайт, Пользователь даёт согласие на обработку его персональных данных в объёме и на условиях, указанных в Политике конфиденциальности.</p>
 
-.nav-link::after {
-    content: '';
-    position: absolute;
-    bottom: -6px; left: 0;
-    width: 0; height: 2px;
-    background: var(--cyan);
-    transition: width 0.3s;
-}
+                    <h3>8. Заключительные положения</h3>
+                    <p>8.1. Соглашение регулируется законодательством Российской Федерации.</p>
+                    <p>8.2. Все споры разрешаются путём переговоров, а при недостижении согласия — в судебном порядке по месту нахождения Администрации.</p>
+                    <p>8.3. Признание недействительным какого-либо положения Соглашения не влечёт недействительности остальных положений.</p>
+                    <p>8.4. При переезде на домен .ru и серверы Яндекса условия Соглашения могут быть обновлены.</p>
 
-.nav-link:hover::after, .nav-link.active::after { width: 100%; }
-
-.hero-badge {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    margin-bottom: 1.5rem;
-    flex-wrap: wrap;
-}
-.badge-name {
-    font-size: 1rem;
-    font-weight: 700;
-    color: #fff;
-    letter-spacing: 1px;
-}
-.badge-status {
-    font-size: 0.75rem;
-    color: var(--cyan);
-    background: rgba(34, 211, 238, 0.1);
-    border: 1px solid rgba(34, 211, 238, 0.3);
-    padding: 0.3rem 0.8rem;
-    border-radius: 50px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.hero-title {
-    font-size: 6rem;
-    font-weight: 900;
-    letter-spacing: 12px;
-    text-align: center;
-    color: #fff;
-    text-shadow: 0 0 30px rgba(59, 130, 246, 0.5), 0 0 60px rgba(59, 130, 246, 0.2);
-    line-height: 1.1;
-    margin-bottom: 2rem;
-}
-
-.hero-quote-wrapper {
-    max-width: 700px;
-    margin: 0 auto 2rem;
-    text-align: center;
-    position: relative;
-}
-.hero-quote {
-    font-size: 1.1rem;
-    font-style: italic;
-    color: #ccc;
-    line-height: 1.8;
-    margin-bottom: 0.5rem;
-}
-.hero-quote-author {
-    display: block;
-    font-size: 0.9rem;
-    color: var(--cyan);
-    font-weight: 600;
-    letter-spacing: 1px;
-}
-.scroll-hint {
-    text-align: center; margin-top: 4rem; font-size: 0.85rem;
-    letter-spacing: 2px; color: var(--text-dim); text-transform: uppercase;
-    animation: pulse 2s infinite;
-}
-
-.about-box, .contact-box {
-    background: var(--bg-card);
-    border: 1px solid rgba(59, 130, 246, 0.1);
-    border-radius: 20px; padding: 3rem; text-align: center;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-    max-width: 800px; margin: 0 auto;
-}
-.about-text { font-size: 1.1rem; color: var(--text-dim); max-width: 700px; margin: 0 auto 1.5rem; }
-.about-stats { display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap; margin-top: 2rem; }
-.stat { display: flex; flex-direction: column; align-items: center; }
-.stat-number { font-size: 2.8rem; font-weight: 900; color: var(--blue-light); }
-.stat-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-dim); }
-
-.timeline { position: relative; max-width: 800px; margin: 0 auto; }
-.timeline::before {
-    content: ''; position: absolute; left: 20px; top: 0; bottom: 0;
-    width: 2px; background: rgba(59, 130, 246, 0.2);
-}
-.timeline-item {
-    position: relative; padding-left: 60px; margin-bottom: 2.5rem;
-}
-.timeline-dot {
-    position: absolute; left: 12px; top: 5px;
-    width: 18px; height: 18px; border-radius: 50%;
-    background: var(--cyan);
-    box-shadow: 0 0 15px var(--cyan);
-}
-.timeline-content {
-    background: var(--bg-card);
-    border: 1px solid rgba(59, 130, 246, 0.1);
-    border-radius: 16px; padding: 1.5rem;
-}
-.timeline-date {
-    font-size: 0.75rem; color: var(--cyan); text-transform: uppercase;
-    letter-spacing: 1px; font-weight: 600;
-}
-.timeline-content h3 { font-size: 1.1rem; color: #fff; margin: 0.5rem 0; }
-.timeline-content p { font-size: 0.9rem; color: var(--text-dim); }
-
-/* --- ИСПРАВЛЕННАЯ ГАЛЕРЕЯ --- */
-.gallery-grid {
-    display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
-    gap: 1.5rem;
-}
-.gallery-item {
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 4/3;
-    object-fit: cover; /* Вот оно, это свойство! */
-    border-radius: 16px;
-    transition: transform 0.3s, box-shadow 0.3s;
-    border: 1px solid rgba(59, 130, 246, 0.1);
-    display: block;
-}
-.gallery-item:hover { 
-    transform: scale(1.02); 
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.15); 
-}
-
-.contact-box p { font-size: 1.1rem; color: var(--text-dim); margin-bottom: 2rem; }
-.contact-form { display: flex; flex-direction: column; gap: 1rem; max-width: 500px; margin: 0 auto; }
-.contact-form input, .contact-form textarea {
-    background: rgba(6, 9, 19, 0.5);
-    border: 1px solid rgba(59, 130, 246, 0.2);
-    border-radius: 8px; padding: 0.8rem 1rem;
-    color: var(--text); font-family: var(--font); font-size: 0.95rem;
-    transition: border-color 0.3s;
-    width: 100%;
-}
-.contact-form input:focus, .contact-form textarea:focus {
-    outline: none; border-color: var(--cyan);
-}
-.contact-btn {
-    display: inline-block; padding: 1rem 3rem;
-    border: 2px solid var(--blue-main); color: #fff;
-    font-size: 1rem; text-transform: uppercase; letter-spacing: 2px;
-    border-radius: 50px; transition: all 0.3s;
-    background: rgba(59, 130, 246, 0.1); cursor: pointer;
-    margin-top: 0.5rem;
-}
-.contact-btn:hover { background: var(--blue-main); box-shadow: 0 0 20px rgba(59, 130, 246, 0.4); }
-
-/* Соцсеть */
-.social-box {
-    background: var(--bg-card);
-    border: 1px solid rgba(59,130,246,0.1);
-    border-radius: 20px;
-    padding: 2rem;
-    max-width: 800px;
-    margin: 0 auto;
-}
-.social-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 2rem;
-    border-bottom: 1px solid rgba(59,130,246,0.1);
-    padding-bottom: 1rem;
-}
-.social-header h3 { color: var(--cyan); margin: 0; }
-.contact-btn.small { padding: 0.5rem 1.5rem; font-size: 0.8rem; margin: 0; }
-
-.create-post {
-    background: rgba(6, 9, 19, 0.6);
-    border: 1px solid rgba(59,130,246,0.1);
-    border-radius: 16px;
-    padding: 1.5rem;
-    margin-bottom: 2rem;
-}
-.create-post textarea {
-    width: 100%;
-    background: transparent;
-    border: none;
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 1rem;
-    resize: vertical;
-    outline: none;
-    margin-bottom: 1rem;
-}
-.post-actions {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    flex-wrap: wrap;
-}
-.file-label {
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    background: rgba(59,130,246,0.1);
-    border: 1px solid rgba(59,130,246,0.2);
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 0.85rem;
-    transition: all 0.3s;
-}
-.file-label:hover { background: rgba(59,130,246,0.2); }
-.cta-btn.small { padding: 0.5rem 1.5rem; font-size: 0.85rem; margin-left: auto; }
-
-.feed { display: flex; flex-direction: column; gap: 1.5rem; }
-.post-card {
-    background: rgba(6, 9, 19, 0.4);
-    border: 1px solid rgba(59,130,246,0.1);
-    border-radius: 16px;
-    padding: 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-.post-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 0.9rem;
-}
-.post-header strong { color: var(--cyan); }
-.post-date { color: var(--text-dim); font-size: 0.8rem; }
-.post-text { color: var(--text); font-size: 1rem; line-height: 1.5; }
-.post-media {
-    max-width: 100%;
-    border-radius: 8px;
-    border: 1px solid rgba(59,130,246,0.1);
-}
-.delete-btn {
-    align-self: flex-end;
-    background: none;
-    border: none;
-    color: #ff4d4d;
-    font-size: 0.8rem;
-    cursor: pointer;
-    opacity: 0.7;
-    transition: opacity 0.3s;
-}
-.delete-btn:hover { opacity: 1; }
-
-/* Профиль и лайки */
-.profile-section {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-    margin-bottom: 2rem;
-    background: rgba(6, 9, 19, 0.4);
-    padding: 1.5rem;
-    border-radius: 16px;
-    border: 1px solid rgba(59,130,246,0.1);
-}
-.avatar-container {
-    width: 80px; height: 80px;
-    border-radius: 50%;
-    overflow: hidden;
-    border: 2px solid var(--cyan);
-    cursor: pointer;
-    flex-shrink: 0;
-}
-.avatar-img {
-    width: 100%; height: 100%;
-    object-fit: cover;
-}
-.profile-info { flex: 1; }
-.profile-info h3 { margin: 0 0 0.2rem 0; color: var(--cyan); }
-.profile-status { font-size: 0.8rem; color: var(--text-dim); margin: 0; }
-.bg-setting { margin-bottom: 1.5rem; }
-.profile-details-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    background: rgba(6, 9, 19, 0.4);
-    padding: 1.5rem;
-    border-radius: 16px;
-    border: 1px solid rgba(59,130,246,0.1);
-}
-.detail-item {
-    font-size: 0.9rem;
-    color: var(--text-dim);
-    display: flex;
-    flex-direction: column;
-}
-.detail-item span:first-child { color: var(--blue-light); font-weight: 600; margin-bottom: 0.2rem; }
-.post-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 1rem;
-    padding-top: 1rem;
-    border-top: 1px solid rgba(59,130,246,0.1);
-}
-.like-btn {
-    background: none;
-    border: none;
-    color: #94a3b8;
-    cursor: pointer;
-    font-size: 1rem;
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    transition: color 0.3s;
-}
-.like-btn.liked { color: #ff4d4d; }
-.like-btn:hover { color: #ff4d4d; }
-
-/* Настройки фона */
-.bg-settings-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    margin-bottom: 1.5rem;
-    background: rgba(6, 9, 19, 0.4);
-    padding: 1rem;
-    border-radius: 16px;
-    border: 1px solid rgba(59,130,246,0.1);
-}
-.bg-setting { flex: 1; min-width: 200px; }
-.bg-theme { display: flex; align-items: center; gap: 0.5rem; }
-.theme-select {
-    background: rgba(6, 9, 19, 0.6);
-    border: 1px solid rgba(59, 130, 246, 0.2);
-    border-radius: 8px;
-    padding: 0.4rem 0.8rem;
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 0.85rem;
-    cursor: pointer;
-}
-
-/* Анимация фона */
-#particle-canvas {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    z-index: 0;
-    pointer-events: none;
-    opacity: 0.6;
-}
-
-/* Глобальные темы */
-body.theme-dark-blue { background-color: #020617; }
-body.theme-dark-blue .aurora-bg {
-    background: radial-gradient(circle at 50% 50%, rgba(30, 58, 138, 0.4) 0%, transparent 70%);
-}
-body.theme-anime-dark { background-color: #1a0b1c; }
-body.theme-anime-dark .aurora-bg {
-    background: radial-gradient(circle at 20% 30%, rgba(255, 0, 204, 0.2) 0%, transparent 50%),
-                radial-gradient(circle at 80% 70%, rgba(51, 51, 255, 0.2) 0%, transparent 50%);
-}
-body.theme-gamer { background-color: #0a0a0a; }
-body.theme-gamer .aurora-bg {
-    background: repeating-linear-gradient(45deg, rgba(34, 211, 238, 0.1) 0px, rgba(34, 211, 238, 0.1) 2px, transparent 2px, transparent 10px);
-}
-
-/* Форма регистрации */
-.auth-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    padding: 20px;
-}
-.auth-card {
-    background: rgba(15, 23, 42, 0.95);
-    border: 1px solid rgba(59, 130, 246, 0.2);
-    border-radius: 24px;
-    padding: 3rem;
-    width: 100%;
-    max-width: 450px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(34, 211, 238, 0.05);
-    position: relative;
-    overflow: hidden;
-}
-.auth-card::before {
-    content: '';
-    position: absolute;
-    top: -50%; left: -50%;
-    width: 200%; height: 200%;
-    background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.1), transparent, rgba(34, 211, 238, 0.1), transparent);
-    animation: rotate 10s linear infinite;
-    z-index: -1;
-}
-@keyframes rotate { 100% { transform: rotate(360deg); } }
-.auth-header { text-align: center; margin-bottom: 2rem; }
-.auth-icon { font-size: 3rem; margin-bottom: 1rem; display: inline-block; filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.5)); }
-.auth-header h2 { font-size: 1.8rem; color: #fff; margin-bottom: 0.5rem; }
-.auth-header p { font-size: 0.9rem; color: var(--text-dim); }
-.auth-form { display: flex; flex-direction: column; gap: 1.2rem; }
-.input-group { display: flex; flex-direction: column; gap: 0.4rem; }
-.input-group label { font-size: 0.85rem; color: var(--blue-light); font-weight: 600; }
-.input-group input {
-    background: rgba(6, 9, 19, 0.6);
-    border: 1px solid rgba(59, 130, 246, 0.2);
-    border-radius: 12px;
-    padding: 0.9rem 1rem;
-    color: #fff;
-    font-family: var(--font);
-    font-size: 1rem;
-    transition: all 0.3s;
-    outline: none;
-}
-.input-group input:focus { border-color: var(--cyan); box-shadow: 0 0 15px rgba(34, 211, 238, 0.15); }
-.password-wrapper { position: relative; display: flex; align-items: center; }
-.password-wrapper input { width: 100%; padding-right: 45px; }
-.eye-btn {
-    position: absolute; right: 10px; background: none; border: none;
-    color: var(--text-dim); font-size: 1.2rem; cursor: pointer; transition: color 0.3s;
-}
-.eye-btn:hover { color: var(--cyan); }
-.password-hint { display: flex; flex-direction: column; gap: 0.3rem; margin-top: 0.3rem; }
-.strength-bar { height: 4px; background: rgba(255, 255, 255, 0.1); border-radius: 2px; overflow: hidden; }
-.strength-fill { height: 100%; width: 0%; border-radius: 2px; transition: width 0.3s, background-color 0.3s; }
-#strengthText { font-size: 0.75rem; color: var(--text-dim); }
-.generate-section { text-align: center; margin: 0.5rem 0; }
-.gen-btn {
-    background: rgba(59, 130, 246, 0.1); border: 1px dashed rgba(59, 130, 246, 0.4);
-    color: var(--cyan); padding: 0.6rem 1.2rem; border-radius: 50px;
-    font-size: 0.85rem; cursor: pointer; transition: all 0.3s; font-family: var(--font);
-}
-.gen-btn:hover { background: rgba(59, 130, 246, 0.2); border-color: var(--cyan); box-shadow: 0 0 15px rgba(34, 211, 238, 0.2); }
-.checkbox-group { flex-direction: row; align-items: flex-start; gap: 0.6rem; }
-.checkbox-label { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.8rem; color: var(--text-dim); cursor: pointer; line-height: 1.4; }
-.checkbox-label input[type="checkbox"] { margin-top: 3px; accent-color: var(--cyan); width: 16px; height: 16px; cursor: pointer; }
-.checkbox-label a { color: var(--blue-light); text-decoration: underline; }
-.auth-submit {
-    background: linear-gradient(135deg, var(--blue-main), var(--cyan));
-    border: none; color: #fff; padding: 1rem; border-radius: 12px;
-    font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
-    cursor: pointer; transition: all 0.3s; margin-top: 0.5rem; font-family: var(--font);
-}
-.auth-submit:hover { box-shadow: 0 0 30px rgba(59, 130, 246, 0.6); transform: translateY(-2px); }
-.auth-switch { text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-dim); }
-.auth-switch a { color: var(--cyan); font-weight: 600; }
-
-/* Юридические документы */
-.legal-box {
-    background: var(--bg-card);
-    border: 1px solid rgba(59,130,246,0.1);
-    border-radius: 20px;
-    padding: 2.5rem;
-    max-width: 900px;
-    margin: 0 auto;
-    text-align: left;
-}
-.legal-box h3 { color: var(--cyan); margin: 1.8rem 0 0.8rem; font-size: 1.1rem; }
-.legal-box h3:first-of-type { margin-top: 1rem; }
-.legal-box p { color: var(--text-dim); margin-bottom: 0.8rem; line-height: 1.8; font-size: 0.95rem; }
-.legal-box strong { color: var(--text); }
-
-/* Модалка соглашения */
-.agreement-modal {
-    display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(6,9,19,0.95); z-index: 100; align-items: center; justify-content: center; padding: 1rem;
-}
-.agreement-content { background: var(--bg-card); border: 1px solid rgba(59,130,246,0.2); border-radius: 20px; padding: 2.5rem; max-width: 500px; text-align: center; }
-.agreement-content h2 { color: var(--cyan); margin-bottom: 1rem; }
-.agreement-content p { color: var(--text-dim); margin-bottom: 1.5rem; }
-.agreement-links { display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 1.5rem; }
-.agreement-links a { color: var(--blue-light); text-decoration: underline; }
-.agreement-actions { display: flex; justify-content: center; }
-
-/* Анонс и кнопки шапки */
-.announce-bar {
-    background: linear-gradient(90deg, #1e3a8a, #0ea5e9);
-    color: #fff; font-size: 0.8rem; text-align: center;
-    padding: 0.6rem 2rem; position: relative; z-index: 50;
-    display: flex; justify-content: center; align-items: center; gap: 1rem;
-}
-.announce-bar b { color: #facc15; }
-.announce-close { background: none; border: none; color: #fff; font-size: 1rem; cursor: pointer; position: absolute; right: 1rem; }
-.header-actions { display: flex; gap: 0.5rem; pointer-events: auto; margin-left: auto; }
-.header-btn {
-    padding: 0.5rem 1.2rem; border-radius: 8px; font-size: 0.75rem; font-weight: 600;
-    text-transform: uppercase; letter-spacing: 1px; color: var(--text);
-    background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px); transition: all 0.3s ease; cursor: pointer;
-}
-.header-btn:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.2); transform: translateY(-2px); }
-.header-btn.accent { background: linear-gradient(135deg, var(--blue-main), var(--cyan)); color: #fff; border: none; box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3); }
-.header-btn.accent:hover { box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5); transform: translateY(-2px); }
-.header-btn.glass { background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.3); color: var(--cyan); }
-.header-btn.glass:hover { background: rgba(59, 130, 246, 0.2); border-color: var(--cyan); }
-
-.hero-cta { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
-.cta-btn {
-    padding: 0.9rem 2rem; background: linear-gradient(135deg, var(--blue-main), var(--cyan));
-    color: #fff; border-radius: 12px; font-size: 0.9rem; font-weight: 600;
-    text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease;
-    border: none; box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3); cursor: pointer;
-}
-.cta-btn:hover { box-shadow: 0 6px 25px rgba(59, 130, 246, 0.5); transform: translateY(-2px); }
-.cta-btn.ghost { background: transparent; border: 2px solid rgba(59, 130, 246, 0.5); color: var(--cyan); box-shadow: none; }
-.cta-btn.ghost:hover { background: rgba(59, 130, 246, 0.1); border-color: var(--cyan); }
-
-.footer { text-align: center; padding: 2rem; border-top: 1px solid rgba(59,130,246,0.1); font-size: 0.8rem; color: var(--text-dim); }
-.footer-links { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 0.8rem; flex-wrap: wrap; }
-.footer-links a { color: var(--blue-light); transition: color 0.3s; }
-.footer-links a:hover { color: var(--cyan); }
-.auth-note { font-size: 0.85rem; color: var(--text-dim); margin-bottom: 1.5rem; }
-.logo-link { display: flex; align-items: center; pointer-events: auto; }
-.logo-svg { width: 40px; height: 40px; }
-.avatar-link { display: flex; align-items: center; pointer-events: auto; text-decoration: none; }
-.header-avatar { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--cyan); object-fit: cover; transition: transform 0.3s, box-shadow 0.3s; background: var(--bg-card); }
-.header-avatar:hover { transform: scale(1.1); box-shadow: 0 0 15px rgba(34, 211, 238, 0.5); }
+                    <h3>9. Контакты</h3>
+                    <p>По вопросам, связанным с Соглашением: <strong>[почта поддержки будет указана позже]</strong>.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
